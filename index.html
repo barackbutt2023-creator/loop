@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sum Two Numbers</title>
+</head>
+<body>
+    <h2>Add Two Numbers</h2>
+    <input type="number" id="num1" placeholder="Enter first number">
+    <input type="number" id="num2" placeholder="Enter second number">
+    <button onclick="calculateSum()">Calculate Sum</button>
+    <p>Result:<span id="result"></span></p>
+    
+    <h2>Subtract Two Numbers</h2>
+    <input type="number" id="snum1" placeholder="Enter first number">
+    <input type="number" id="snum2" placeholder="Enter second number">
+    <button onclick="calculateSubtract()">Calculate Difference</button>
+    <p>Result:<span id="sresult"></span></p>
+    
+
+    <h2>Multiply Two Numbers</h2>
+    <input type="number" id="pnum1" placeholder="Enter first number">
+    <input type="number" id="pnum2" placeholder="Enter second number">
+    <button onclick="calculateProduct()">Calculate Product</button>
+    <p>Result:<span id="presult"></span></p>
+
+    <h2>Divide Two Numbers</h2>
+    <input type="number" id="qnum1" placeholder="Enter first number">
+    <input type="number" id="qnum2" placeholder="Enter second number">
+    <button onclick="calculateQuotient()">Calculate Quotient</button>
+    <p>Result:<span id="qresult"></span></p>
+
+    <script>
+        function calculateSum() {
+            // Get the values from the input field
+            let num1 = parseFloat(document.getElementById('num1').value);
+            let num2 = parseFloat(document.getElementById('num2').value);
+            
+            // Calculate the sum
+            let sum = num1 +num2
+            
+            // Display the result
+            document.getElementById('result').textContent = sum;
+        }
+
+        function calculateSubtract() {
+            // Get the values from the input field
+            let snum1 = parseFloat(document.getElementById('snum1').value);
+            let snum2 = parseFloat(document.getElementById('snum2').value);
+            
+            // Calculate the product
+            let difference = snum1 - snum2
+            
+            // Display the result
+            document.getElementById('sresult').textContent = difference;
+        }
+        
+        function calculateProduct() {
+            // Get the values from the input field
+            let pnum1 = parseFloat(document.getElementById('pnum1').value);
+            let pnum2 = parseFloat(document.getElementById('pnum2').value);
+            
+            // Calculate the product
+            let product = pnum1 * pnum2
+            
+            // Display the result
+            document.getElementById('presult').textContent = product;
+        }
+
+        function calculateQuotient() {
+            // Get the values from the input field
+            let qnum1 = parseFloat(document.getElementById('qnum1').value);
+            let qnum2 = parseFloat(document.getElementById('qnum2').value);
+            
+            // Calculate the product
+            let quotient = qnum1 / qnum2
+            
+            // Display the result
+            document.getElementById('qresult').textContent = quotient;
+        }
+
+    </script>
+</body>
+</html>
